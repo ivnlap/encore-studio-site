@@ -60,11 +60,11 @@
   .hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
   .hero-art{position:relative;align-self:stretch;min-height:560px}
   .stack{position:absolute;inset:40px 4vw 70px 0}
-  .clip{position:absolute;top:50%;height:86%;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:#1a1917;box-shadow:0 24px 50px rgba(0,0,0,.5)}
-  .clip video{width:100%;height:100%;object-fit:cover}
-  .c1{left:4%;transform:translateY(-50%) rotate(-7deg)}
-  .c3{right:2%;transform:translateY(-50%) rotate(7deg)}
-  .c2{left:50%;transform:translate(-50%,-50%);height:96%;z-index:2}
+  .clip{position:absolute;top:50%;height:74%;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:#1a1917;box-shadow:0 24px 50px rgba(0,0,0,.5)}
+  .clip picture,.clip img{display:block;width:100%;height:100%;object-fit:cover}
+  .c1{left:0;transform:translateY(-46%) rotate(-8deg)}
+  .c3{right:0;transform:translateY(-46%) rotate(8deg)}
+  .c2{left:50%;transform:translate(-50%,-50%);height:88%;z-index:2}
   .hero-tag{position:absolute;left:50%;transform:translateX(-50%);bottom:22px;z-index:3;white-space:nowrap;background:rgba(12,12,12,.78);border:1px solid rgba(244,242,238,.15);border-radius:999px;padding:8px 16px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 
   /* proof strip */
@@ -238,11 +238,11 @@
   </div>
   <div class="hero-art">
     <div class="stack">
-      <div class="clip c1"><video src="media/244daee80031510f98ac53a70f4fb389.mp4" poster="media/244daee80031510f98ac53a70f4fb389.jpg" muted autoplay loop playsinline preload="metadata" aria-hidden="true"></video></div>
-      <div class="clip c3"><video src="media/a9916e553a440577b24386d3d0526a03.mp4" poster="media/a9916e553a440577b24386d3d0526a03.jpg" muted autoplay loop playsinline preload="metadata" aria-hidden="true"></video></div>
-      <div class="clip c2"><video src="media/6fa10287b63e10809195ccc8bf9c065c.mp4" poster="media/6fa10287b63e10809195ccc8bf9c065c.jpg" muted autoplay loop playsinline preload="metadata" aria-hidden="true"></video></div>
+      <div class="clip c1"><picture><source type="image/webp" srcset="media/hero/girl.webp"><img src="media/hero/girl.jpg" alt="Felt-doll heroine with an ice cream" data-i18n-alt="alt.hero.girl" fetchpriority="high"></picture></div>
+      <div class="clip c3"><picture><source type="image/webp" srcset="media/hero/yeti.webp"><img src="media/hero/yeti.jpg" alt="Yeti and two skiers on a snowy slope" data-i18n-alt="alt.hero.yeti" fetchpriority="high"></picture></div>
+      <div class="clip c2"><picture><source type="image/webp" srcset="media/hero/alex.webp"><img src="media/hero/alex.jpg" alt="Alex from our Hello Alex series" data-i18n-alt="alt.hero.alex" fetchpriority="high"></picture></div>
     </div>
-    <div class="hero-tag" data-i18n="hero.tag">One character, three scenes</div>
+    <div class="hero-tag" data-i18n="hero.tag">Characters from our projects</div>
   </div>
 </section>
 
@@ -438,7 +438,8 @@ var I18N_RU={
   'hero.title':'Мультфильмы и анимация для брендов',
   'hero.text':'Реклама с персонажем, анимационные сериалы, маскоты и клипы, созданные с помощью нейросетей. Персонаж сохраняет лицо от ролика к ролику, каждая сцена проходит раскадровку и арт-директора. Для брендов, приложений, YouTube-каналов, edtech и издательств.',
   'hero.test':'Получить пробник','hero.watch':'Смотреть работы',
-  'hero.tag':'Один персонаж, три сцены',
+  'hero.tag':'Персонажи из наших проектов',
+  'alt.hero.girl':'Героиня-кукла из фетра с мороженым','alt.hero.yeti':'Йети и две лыжницы на снежном склоне','alt.hero.alex':'Алекс из нашего сериала Hello Alex',
   'proof.1':'<b>545 058</b>просмотров коротких серий Hello Alex за полтора месяца',
   'proof.2':'<b>98,8%</b>просмотров от новых зрителей',
   'proof.3':'<b>+496</b>подписчиков за тот же период',
