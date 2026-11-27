@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Encore Studio | AI animation for kids' brands</title>
-<meta name="description" content="AI animation studio: cartoon series, kids' songs, characters and mascots for YouTube channels, apps, edtech, publishers and brands. Free 10-second test by your brief.">
+<title>Encore Studio | Cartoons and animation for brands</title>
+<meta name="description" content="AI animation studio: character ads, animated series, mascots and music videos for brands, apps, YouTube channels and publishers. Free 10-second test by your brief.">
 <link rel="canonical" href="https://encore-ai.cc/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://encore-ai.cc/">
-<meta property="og:title" content="Encore Studio | AI animation for kids' brands">
-<meta property="og:description" content="Cartoon series, kids' songs and characters that keep their face from episode to episode.">
-<meta property="og:image" content="https://encore-ai.cc/media/alex/og.jpg">
+<meta property="og:title" content="Encore Studio | Cartoons and animation for brands">
+<meta property="og:description" content="Character ads, animated series and mascots. Your character keeps the same face from video to video.">
+<meta property="og:image" content="https://encore-ai.cc/media/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0c0c0c">
 <link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -58,9 +58,14 @@
   .hero h1{margin:0 0 24px;font-size:clamp(40px,5.6vw,80px);line-height:1;color:var(--text)}
   .hero p{margin:0 0 32px;font-size:17px;line-height:1.65;color:var(--muted);max-width:560px}
   .hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
-  .hero-art{position:relative;align-self:end;display:flex;justify-content:center}
-  .hero-art img{width:min(100%,440px);height:auto;margin-top:40px;filter:drop-shadow(0 30px 40px rgba(0,0,0,.45))}
-  .hero-tag{position:absolute;left:50%;transform:translateX(-50%);bottom:28px;white-space:nowrap;background:rgba(12,12,12,.78);border:1px solid rgba(244,242,238,.15);border-radius:999px;padding:8px 16px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .hero-art{position:relative;align-self:stretch;min-height:560px}
+  .stack{position:absolute;inset:40px 4vw 70px 0}
+  .clip{position:absolute;top:50%;height:86%;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:#1a1917;box-shadow:0 24px 50px rgba(0,0,0,.5)}
+  .clip video{width:100%;height:100%;object-fit:cover}
+  .c1{left:4%;transform:translateY(-50%) rotate(-7deg)}
+  .c3{right:2%;transform:translateY(-50%) rotate(7deg)}
+  .c2{left:50%;transform:translate(-50%,-50%);height:96%;z-index:2}
+  .hero-tag{position:absolute;left:50%;transform:translateX(-50%);bottom:22px;z-index:3;white-space:nowrap;background:rgba(12,12,12,.78);border:1px solid rgba(244,242,238,.15);border-radius:999px;padding:8px 16px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 
   /* proof strip */
   .proof{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0 var(--pad) 110px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -169,7 +174,8 @@
     nav.main{display:none}
     .hero{grid-template-columns:1fr;min-height:0}
     .hero-text{padding:44px 24px 8px}
-    .hero-art img{width:min(78%,340px);margin-top:0}
+    .hero-art{min-height:420px}
+    .stack{inset:20px 16px 64px}
     .hero-tag{bottom:18px}
     .proof{grid-template-columns:repeat(2,minmax(0,1fr))}
     .proof div:nth-child(3){padding-left:0;border-left:0}
@@ -223,19 +229,20 @@
 <section id="top" class="hero" style="padding-bottom:0">
   <div class="hero-text">
     <div class="kicker" data-i18n="hero.kicker">AI animation studio</div>
-    <h1 class="display" data-i18n="hero.title">Cartoons and characters for kids' brands</h1>
-    <p data-i18n="hero.text">Series, songs and mascots made with AI. Your hero keeps the same face from episode to episode, and every scene goes through a storyboard and an art director. For kids' YouTube channels, apps, edtech, publishers and brands.</p>
+    <h1 class="display" data-i18n="hero.title">Cartoons and animation for brands</h1>
+    <p data-i18n="hero.text">Character ads, animated series, mascots and music videos made with AI. Your character keeps the same face from video to video, and every scene goes through a storyboard and an art director. For brands, apps, YouTube channels, edtech and publishers.</p>
     <div class="hero-ctas">
       <a href="#contact" class="btn btn-fill" data-i18n="hero.test">Get a free 10-second test</a>
-      <a href="#alex" class="btn btn-line" data-i18n="hero.watch">Watch Hello Alex</a>
+      <a href="#alex" class="btn btn-line" data-i18n="hero.watch">See the work</a>
     </div>
   </div>
   <div class="hero-art">
-    <picture>
-      <source type="image/webp" srcset="media/alex/mascot-wave-440.webp 440w, media/alex/mascot-wave-880.webp 880w" sizes="(max-width:860px) 78vw, 440px">
-      <img src="media/alex/mascot-wave-440.png" width="440" height="666" alt="Alex, the hero of our Hello Alex series" data-i18n-alt="alt.hero" fetchpriority="high">
-    </picture>
-    <div class="hero-tag" data-i18n="hero.tag">Alex · our own series</div>
+    <div class="stack">
+      <div class="clip c1"><video src="media/244daee80031510f98ac53a70f4fb389.mp4" poster="media/244daee80031510f98ac53a70f4fb389.jpg" muted autoplay loop playsinline preload="metadata" aria-hidden="true"></video></div>
+      <div class="clip c3"><video src="media/a9916e553a440577b24386d3d0526a03.mp4" poster="media/a9916e553a440577b24386d3d0526a03.jpg" muted autoplay loop playsinline preload="metadata" aria-hidden="true"></video></div>
+      <div class="clip c2"><video src="media/6fa10287b63e10809195ccc8bf9c065c.mp4" poster="media/6fa10287b63e10809195ccc8bf9c065c.jpg" muted autoplay loop playsinline preload="metadata" aria-hidden="true"></video></div>
+    </div>
+    <div class="hero-tag" data-i18n="hero.tag">One character, three scenes</div>
   </div>
 </section>
 
@@ -278,47 +285,35 @@
   </div>
 </section>
 
-<!-- CHARACTERS -->
-<section id="characters" class="wrap">
-  <div class="kicker" data-i18n="chars.kicker">Character consistency</div>
-  <h2 class="h2" data-i18n="chars.title">One hero, any scene</h2>
-  <p class="lead" data-i18n="chars.text">We fix the character on a model sheet: face, proportions, clothes and palette. After that it moves into new scenes without changing. Here is the same heroine in three clips. Tap a clip to turn on the sound.</p>
-  <div class="chars">
-    <div class="video-wrap"><video src="media/244daee80031510f98ac53a70f4fb389.mp4" poster="media/244daee80031510f98ac53a70f4fb389.jpg" muted autoplay loop playsinline preload="metadata" onclick="toggleVideo(this)"></video><div class="sound-hint" data-i18n="chars.sound">Sound off</div></div>
-    <div class="video-wrap"><video src="media/6fa10287b63e10809195ccc8bf9c065c.mp4" poster="media/6fa10287b63e10809195ccc8bf9c065c.jpg" muted autoplay loop playsinline preload="metadata" onclick="toggleVideo(this)"></video><div class="sound-hint" data-i18n="chars.sound">Sound off</div></div>
-    <div class="video-wrap"><video src="media/a9916e553a440577b24386d3d0526a03.mp4" poster="media/a9916e553a440577b24386d3d0526a03.jpg" muted autoplay loop playsinline preload="metadata" onclick="toggleVideo(this)"></video><div class="sound-hint" data-i18n="chars.sound">Sound off</div></div>
-  </div>
-</section>
-
 <!-- SERVICES -->
 <section id="services" class="wrap">
   <h2 class="h2" data-i18n="services.title">Services</h2>
-  <p class="lead" data-i18n="services.text">Animation for kids is the core of the studio. We also make photo and product ads for brands.</p>
+  <p class="lead" data-i18n="services.text">Animation is the core of the studio. We also make photo and product ads for brands.</p>
   <div class="grid-cards">
     <div class="card">
+      <h3 data-i18n="s5.title">Ads with a character</h3>
+      <p data-i18n="s5.text">Short videos with your character for ads, app stores, YouTube Shorts and TikTok.</p>
+      <div class="price" data-i18n="s5.price"><span>Clip 15–20 s</span>from $100</div>
+    </div>
+    <div class="card">
       <h3 data-i18n="s1.title">Animated series</h3>
-      <p data-i18n="s1.text">Episodes and shorts for YouTube with a recurring hero: script, storyboard, voice, music and editing.</p>
+      <p data-i18n="s1.text">Episodes and shorts with a recurring character for YouTube and social media: script, storyboard, voice, music and editing.</p>
       <div class="price" data-i18n="s1.price"><span>Clip 15–20 s</span>from $100</div>
     </div>
     <div class="card">
-      <h3 data-i18n="s2.title">Kids' songs</h3>
-      <p data-i18n="s2.text">Music videos for nursery rhymes and learning songs. We animate your track or write a new one with lyrics for the right age.</p>
-      <div class="price" data-i18n="s2.price"><span>Clip 15–20 s</span>from $100</div>
-    </div>
-    <div class="card">
       <h3 data-i18n="s3.title">Characters and mascots</h3>
-      <p data-i18n="s3.text">A hero for an app, a book or a brand: model sheet, poses and emotions. The character looks the same in every video and banner.</p>
+      <p data-i18n="s3.text">A character for a brand, an app or a book: model sheet, poses and emotions. It looks the same in every video and banner.</p>
       <div class="price" data-i18n="s3.price"><span>Character</span>from $35</div>
     </div>
     <div class="card">
-      <h3 data-i18n="s4.title">Books into cartoons</h3>
-      <p data-i18n="s4.text">For publishers and authors: we bring a children's book to life, from an animated trailer to a series based on its illustrations.</p>
-      <div class="price" data-i18n="s4.price"><span>Clip 15–20 s</span>from $100</div>
+      <h3 data-i18n="s2.title">Music videos</h3>
+      <p data-i18n="s2.text">Animated videos for songs and jingles. We animate your track or write a new song for the brand.</p>
+      <div class="price" data-i18n="s2.price"><span>Clip 15–20 s</span>from $100</div>
     </div>
     <div class="card">
-      <h3 data-i18n="s5.title">Ads with a character</h3>
-      <p data-i18n="s5.text">Short videos with your hero for app stores, YouTube Shorts, TikTok and promos of kids' products.</p>
-      <div class="price" data-i18n="s5.price"><span>Clip 15–20 s</span>from $100</div>
+      <h3 data-i18n="s4.title">Books into cartoons</h3>
+      <p data-i18n="s4.text">For publishers and authors: we bring a book to life, from an animated trailer to a series based on its illustrations.</p>
+      <div class="price" data-i18n="s4.price"><span>Clip 15–20 s</span>from $100</div>
     </div>
     <a class="card alt" href="#other">
       <h3 data-i18n="s6.title">Photo and product ads</h3>
@@ -332,8 +327,8 @@
 <section id="process" class="wrap">
   <h2 class="h2" data-i18n="process.title">How we work</h2>
   <div class="steps" style="margin-top:36px">
-    <div><div class="n">01</div><h3 data-i18n="p1.title">Idea and script</h3><p data-i18n="p1.text">We start from the age of your viewers and the goal of the video, then offer a plot, lyrics and a hook for the first seconds.</p></div>
-    <div><div class="n">02</div><h3 data-i18n="p2.title">Character</h3><p data-i18n="p2.text">We draw the hero on a model sheet and approve the look with you before any animation starts.</p></div>
+    <div><div class="n">01</div><h3 data-i18n="p1.title">Idea and script</h3><p data-i18n="p1.text">We start from your audience and the goal of the video, then offer a plot, a script and a hook for the first seconds.</p></div>
+    <div><div class="n">02</div><h3 data-i18n="p2.title">Character</h3><p data-i18n="p2.text">We design the character on a model sheet and approve the look with you before any animation starts.</p></div>
     <div><div class="n">03</div><h3 data-i18n="p3.title">Storyboard</h3><p data-i18n="p3.text">Every scene is planned frame by frame, so you know what the video will look like before we animate it.</p></div>
     <div><div class="n">04</div><h3 data-i18n="p4.title">Animation and sound</h3><p data-i18n="p4.text">Animation, voice, music and editing. The art director selects the shots, and you receive the finished cut.</p></div>
   </div>
@@ -347,7 +342,7 @@
     <div class="plan-main">
       <div class="tag" data-i18n="plan.tag">Month of content</div>
       <div class="big" data-i18n="plan.big">from $520</div>
-      <p data-i18n="plan.text">8 clips with your hero per month, $65 per clip. A steady release schedule for a channel or an app.</p>
+      <p data-i18n="plan.text">8 clips with your character per month, $65 per clip. A steady release schedule for a brand account, a channel or an app.</p>
       <a href="#contact" class="btn" data-i18n="plan.cta">Discuss the plan</a>
     </div>
     <div>
@@ -390,9 +385,9 @@
 <section id="faq" class="wrap">
   <h2 class="h2">FAQ</h2>
   <div class="faq" style="margin-top:36px">
-    <div class="faq-row"><button type="button" onclick="toggleFaq(this)" aria-expanded="false"><span class="num">/01</span><span class="q" data-i18n="f1.q">Will the character look the same in every episode?</span><span class="arr">↓</span></button><div class="ans" data-i18n="f1.a">Yes. The model sheet fixes the face, proportions, clothes and palette. Every new scene is checked against it, and shots where the hero drifts never reach you.</div></div>
-    <div class="faq-row"><button type="button" onclick="toggleFaq(this)" aria-expanded="false"><span class="num">/02</span><span class="q" data-i18n="f2.q">What do you need from us to start?</span><span class="arr">↓</span></button><div class="ans" data-i18n="f2.a">The goal of the video, the age of your viewers and a few references. If you already have a character, a book or a style guide, send them too. If you don't, we'll design the hero.</div></div>
-    <div class="faq-row"><button type="button" onclick="toggleFaq(this)" aria-expanded="false"><span class="num">/03</span><span class="q" data-i18n="f3.q">Can you animate our existing character or book?</span><span class="arr">↓</span></button><div class="ans" data-i18n="f3.a">Yes. We work from your art: book illustrations, an app mascot or a brand style guide. The character keeps its look and gets new scenes and motion.</div></div>
+    <div class="faq-row"><button type="button" onclick="toggleFaq(this)" aria-expanded="false"><span class="num">/01</span><span class="q" data-i18n="f1.q">Will the character look the same in every video?</span><span class="arr">↓</span></button><div class="ans" data-i18n="f1.a">Yes. The model sheet fixes the face, proportions, clothes and palette. Every new scene is checked against it, and shots where the character drifts never reach you.</div></div>
+    <div class="faq-row"><button type="button" onclick="toggleFaq(this)" aria-expanded="false"><span class="num">/02</span><span class="q" data-i18n="f2.q">What do you need from us to start?</span><span class="arr">↓</span></button><div class="ans" data-i18n="f2.a">The goal of the video, your audience and a few references. If you already have a character, a mascot or a style guide, send them too. If you don't, we'll design the character.</div></div>
+    <div class="faq-row"><button type="button" onclick="toggleFaq(this)" aria-expanded="false"><span class="num">/03</span><span class="q" data-i18n="f3.q">Can you animate our existing mascot or book?</span><span class="arr">↓</span></button><div class="ans" data-i18n="f3.a">Yes. We work from your art: book illustrations, an app mascot or a brand style guide. The character keeps its look and gets new scenes and motion.</div></div>
     <div class="faq-row"><button type="button" onclick="toggleFaq(this)" aria-expanded="false"><span class="num">/04</span><span class="q" data-i18n="f4.q">How long does it take?</span><span class="arr">↓</span></button><div class="ans" data-i18n="f4.a">We name the timeline once the brief is approved. Urgent delivery within 48 hours costs 25% extra.</div></div>
     <div class="faq-row"><button type="button" onclick="toggleFaq(this)" aria-expanded="false"><span class="num">/05</span><span class="q" data-i18n="f5.q">Which languages do you work in?</span><span class="arr">↓</span></button><div class="ans" data-i18n="f5.a">English and Russian: voice, songs and on-screen text. Other languages by agreement.</div></div>
     <div class="faq-row"><button type="button" onclick="toggleFaq(this)" aria-expanded="false"><span class="num">/06</span><span class="q" data-i18n="f6.q">How does the free test work?</span><span class="arr">↓</span></button><div class="ans" data-i18n="f6.a">Send a brief, and we'll come back with an idea and a 10-second fragment with your character. It's free for brands with a regular need. Payment for the main work is 50/50.</div></div>
@@ -404,8 +399,8 @@
 <footer id="contact">
   <div class="contact">
     <div>
-      <h2 class="h2" data-i18n="contact.title">Tell us about your hero</h2>
-      <p data-i18n="contact.text">Send the brief, a character or a book. We'll reply within 1–2 business days with an idea and a plan for the free test.</p>
+      <h2 class="h2" data-i18n="contact.title">Tell us about your project</h2>
+      <p data-i18n="contact.text">Send a brief, your character or references. We'll reply within 1–2 business days with an idea and a plan for the free test.</p>
       <a class="mail" href="mailto:hello@encore-ai.cc">hello@encore-ai.cc</a>
     </div>
     <div class="channels">
@@ -436,15 +431,14 @@ function toggleVideo(v){
 }
 function toggleFaq(b){var r=b.parentNode,o=!r.classList.contains('open');r.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');}
 var I18N_RU={
-  'title':'Encore Studio | AI-мультфильмы для детских брендов',
+  'title':'Encore Studio | Мультфильмы и анимация для брендов',
   'nav.work':'Работы','nav.services':'Услуги','nav.prices':'Цены',
   'header.cta':'Написать →',
   'hero.kicker':'Студия AI-анимации',
-  'hero.title':'Мультфильмы и персонажи для детских брендов',
-  'hero.text':'Сериалы, песенки и маскоты, созданные с помощью нейросетей. Герой сохраняет лицо от серии к серии, каждая сцена проходит раскадровку и арт-директора. Для детских YouTube-каналов, приложений, edtech, издательств и брендов.',
-  'hero.test':'Получить пробник','hero.watch':'Смотреть Hello Alex',
-  'hero.tag':'Алекс · наш сериал',
-  'alt.hero':'Алекс, герой нашего сериала Hello Alex',
+  'hero.title':'Мультфильмы и анимация для брендов',
+  'hero.text':'Реклама с персонажем, анимационные сериалы, маскоты и клипы, созданные с помощью нейросетей. Персонаж сохраняет лицо от ролика к ролику, каждая сцена проходит раскадровку и арт-директора. Для брендов, приложений, YouTube-каналов, edtech и издательств.',
+  'hero.test':'Получить пробник','hero.watch':'Смотреть работы',
+  'hero.tag':'Один персонаж, три сцены',
   'proof.1':'<b>545 058</b>просмотров коротких серий Hello Alex за полтора месяца',
   'proof.2':'<b>98,8%</b>просмотров от новых зрителей',
   'proof.3':'<b>+496</b>подписчиков за тот же период',
@@ -454,24 +448,21 @@ var I18N_RU={
   'alex.stat1':'<b>545 058</b> просмотров за 1,5 месяца','alex.stat2':'<b>98,8%</b> от неподписчиков','alex.stat3':'<b>+496</b> новых подписчиков',
   'alex.yt.title':'Полные серии','alex.yt.text':'На YouTube-канале @KikiToony',
   'alt.ep':'Обложка серии Hello Alex','alt.chart':'Короткие серии Hello Alex: статистика просмотров и подписчиков',
-  'chars.kicker':'Персонаж не меняется','chars.title':'Один герой в любой сцене',
-  'chars.text':'Фиксируем персонажа на модельном листе: лицо, пропорции, одежду и палитру. После этого он переходит в новые сцены без изменений. Ниже одна и та же героиня в трёх роликах. Нажмите на ролик, чтобы включить звук.',
-  'chars.sound':'Без звука',
-  'services.title':'Услуги','services.text':'Детская анимация составляет основу студии. Ещё делаем фото и рекламу товаров для брендов.',
-  's1.title':'Анимационные сериалы','s1.text':'Серии и шортсы для YouTube с постоянным героем: сценарий, раскадровка, озвучка, музыка и монтаж.','s1.price':'<span>Ролик 15–20 с</span>от 8 400 ₽',
-  's2.title':'Детские песенки','s2.text':'Клипы на потешки и обучающие песни. Анимируем ваш трек или пишем новый, с текстом под нужный возраст.','s2.price':'<span>Ролик 15–20 с</span>от 8 400 ₽',
-  's3.title':'Персонажи и маскоты','s3.text':'Герой для приложения, книги или бренда: модельный лист, позы и эмоции. Персонаж одинаковый в каждом ролике и баннере.','s3.price':'<span>Персонаж</span>от 3 500 ₽',
-  's4.title':'Книги в мультфильмы','s4.text':'Для издательств и авторов: оживляем детскую книгу, от анимированного трейлера до сериала по её иллюстрациям.','s4.price':'<span>Ролик 15–20 с</span>от 8 400 ₽',
-  's5.title':'Реклама с персонажем','s5.text':'Короткие ролики с вашим героем для магазинов приложений, YouTube Shorts, VK Клипов и промо детских товаров.','s5.price':'<span>Ролик 15–20 с</span>от 8 400 ₽',
+  'services.title':'Услуги','services.text':'Анимация составляет основу студии. Ещё делаем фото и рекламу товаров для брендов.',
+  's1.title':'Анимационные сериалы','s1.text':'Серии и шортсы с постоянным персонажем для YouTube и соцсетей: сценарий, раскадровка, озвучка, музыка и монтаж.','s1.price':'<span>Ролик 15–20 с</span>от 8 400 ₽',
+  's2.title':'Анимационные клипы','s2.text':'Клипы на песни и джинглы. Анимируем ваш трек или пишем новую песню для бренда.','s2.price':'<span>Ролик 15–20 с</span>от 8 400 ₽',
+  's3.title':'Персонажи и маскоты','s3.text':'Персонаж для бренда, приложения или книги: модельный лист, позы и эмоции. Он одинаковый в каждом ролике и баннере.','s3.price':'<span>Персонаж</span>от 3 500 ₽',
+  's4.title':'Книги в мультфильмы','s4.text':'Для издательств и авторов: оживляем книгу, от анимированного трейлера до сериала по её иллюстрациям.','s4.price':'<span>Ролик 15–20 с</span>от 8 400 ₽',
+  's5.title':'Реклама с персонажем','s5.text':'Короткие ролики с вашим персонажем для рекламы, магазинов приложений, YouTube Shorts и VK Клипов.','s5.price':'<span>Ролик 15–20 с</span>от 8 400 ₽',
   's6.title':'Фото и реклама товаров','s6.text':'Реклама товаров, нейрофотосессии и карточки для маркетплейсов. Примеры ниже на странице.','s6.price':'<span>Смотреть примеры</span>↓',
   'process.title':'Как работаем',
-  'p1.title':'Идея и сценарий','p1.text':'Отталкиваемся от возраста зрителей и задачи ролика: предлагаем сюжет, текст песни и зацепку на первые секунды.',
-  'p2.title':'Персонаж','p2.text':'Рисуем героя на модельном листе и согласуем образ с вами до начала анимации.',
+  'p1.title':'Идея и сценарий','p1.text':'Отталкиваемся от аудитории и задачи ролика: предлагаем сюжет, сценарий и зацепку на первые секунды.',
+  'p2.title':'Персонаж','p2.text':'Рисуем персонажа на модельном листе и согласуем образ с вами до начала анимации.',
   'p3.title':'Раскадровка','p3.text':'Каждую сцену расписываем по кадрам, поэтому вы видите будущий ролик до того, как мы его анимируем.',
   'p4.title':'Анимация и звук','p4.text':'Анимация, озвучка, музыка и монтаж. Кадры отбирает арт-директор, вы получаете готовый ролик.',
   'team':'Арт-дирекшн: <b>награды D&amp;AD и Young Ones</b>, 7+ лет в контент-маркетинге крупных tech-компаний.',
   'prices.title':'Цены',
-  'plan.tag':'Месяц контента','plan.big':'от 43 200 ₽','plan.text':'8 роликов с вашим героем в месяц, 5 400 ₽ за ролик. Ровный график выпуска для канала или приложения.','plan.cta':'Обсудить план',
+  'plan.tag':'Месяц контента','plan.big':'от 43 200 ₽','plan.text':'8 роликов с вашим персонажем в месяц, 5 400 ₽ за ролик. Ровный график выпуска для аккаунта бренда, канала или приложения.','plan.cta':'Обсудить план',
   'pr.1':'<span>Пакет от 4 роликов</span><span>6 700 ₽ за ролик</span>',
   'pr.2':'<span>Один ролик 15–20 с</span><span>от 8 400 ₽</span>',
   'pr.3':'<span>Новый персонаж</span><span>от 3 500 ₽</span>',
@@ -484,14 +475,14 @@ var I18N_RU={
   'alt.ads.1':'Реклама товара, работа 1','alt.ads.2':'Реклама товара, работа 2','alt.ads.3':'Реклама товара, работа 3',
   'alt.market.1':'Карточка для маркетплейса, работа 1','alt.market.2':'Карточка для маркетплейса, работа 2','alt.market.3':'Карточка для маркетплейса, работа 3',
   'alt.photo.1':'Нейрофотосессия, работа 1','alt.photo.2':'Нейрофотосессия, работа 2','alt.photo.3':'Нейрофотосессия, работа 3','alt.photo.4':'Нейрофотосессия, работа 4','alt.photo.5':'Нейрофотосессия, работа 5',
-  'f1.q':'Персонаж будет одинаковым во всех сериях?','f1.a':'Да. Модельный лист фиксирует лицо, пропорции, одежду и палитру. Каждую новую сцену сверяем с ним, и кадры, где герой «поплыл», до вас не доходят.',
-  'f2.q':'Что нужно от нас для старта?','f2.a':'Задача ролика, возраст зрителей и несколько референсов. Если у вас уже есть персонаж, книга или гайдлайн, пришлите и их. Если нет, придумаем героя.',
-  'f3.q':'Можете оживить нашего персонажа или книгу?','f3.a':'Да. Работаем от ваших материалов: иллюстраций книги, маскота приложения или гайдлайна бренда. Персонаж сохраняет облик и получает новые сцены и движение.',
+  'f1.q':'Персонаж будет одинаковым во всех роликах?','f1.a':'Да. Модельный лист фиксирует лицо, пропорции, одежду и палитру. Каждую новую сцену сверяем с ним, и кадры, где персонаж «поплыл», до вас не доходят.',
+  'f2.q':'Что нужно от нас для старта?','f2.a':'Задача ролика, аудитория и несколько референсов. Если у вас уже есть персонаж, маскот или гайдлайн, пришлите и их. Если нет, придумаем персонажа.',
+  'f3.q':'Можете оживить нашего маскота или книгу?','f3.a':'Да. Работаем от ваших материалов: иллюстраций книги, маскота приложения или гайдлайна бренда. Персонаж сохраняет облик и получает новые сцены и движение.',
   'f4.q':'Сколько времени занимает работа?','f4.a':'Сроки называем после утверждения брифа. Срочная сдача за 48 часов стоит на 25% дороже.',
   'f5.q':'На каких языках делаете ролики?','f5.a':'На русском и английском: озвучка, песни и текст в кадре. Другие языки по договорённости.',
   'f6.q':'Как работает пробник?','f6.a':'Присылаете бриф, мы возвращаемся с идеей и фрагментом на 10 секунд с вашим персонажем. Для бренда с регулярной задачей это бесплатно, для разового заказа 1 500 ₽ в зачёт заказа. Основная работа оплачивается 50/50.',
   'f7.q':'Фото и рекламу товаров тоже делаете?','f7.a':'Да: реклама товаров, нейрофотосессии и карточки для маркетплейсов. Примеры в разделе «Фото и реклама».',
-  'contact.title':'Расскажите о вашем герое','contact.text':'Пришлите бриф, персонажа или книгу. Ответим в течение 1–2 рабочих дней с идеей и планом пробника.',
+  'contact.title':'Расскажите о вашей задаче','contact.text':'Пришлите бриф, персонажа или референсы. Ответим в течение 1–2 рабочих дней с идеей и планом пробника.',
   'ch.tg':'Telegram-канал',
   'footer.rights':'© 2026 Encore Studio','footer.ai':'Работы созданы с помощью нейросетей'
 };
